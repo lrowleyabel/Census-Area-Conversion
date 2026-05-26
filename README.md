@@ -22,7 +22,11 @@ This code solves these issues by using a consistent method across each nation to
 
 
 
-<img src="Plots/Introduction Plot.png" alt="Picture1" style="zoom:25%;" />
+
+
+<p align="center">
+  <img src="Plots/Introduction Plot.png" width="800">
+</p>
 
 
 
@@ -47,7 +51,7 @@ The below outlines the method used to assign 2011 census areas to 2021/2022 cens
 4. For each 2021 LSOA - 2011 LSOA pair, calculate the total population of the intersecting 2011 Output Areas, which we call the cross-over population
 5. For each 2021 LSOA, calculate the total population from the all of the intersecting 2011 Output Areas (regardless of which 2011 LSOA it comes from), which we call the 2021 LSOA's reconstructed 2011 population
 6. For each 2021 LSOA - 2011 LSOA pair, the weight is calculated as the cross-over population divided by the 2021 LSOA's reconstructed 2011 population
-7. Using these weights ($$ w $$), for a variable measured for 2011 LSOAs ($$ x $$), we can then calculate the population-weighted mean for the 2021 LSOA ($$ \overline{x}_w $$) as:
+7. Using these weights ($w$), for a variable measured for 2011 LSOAs ($x$), we can then calculate the population-weighted mean for the 2021 LSOA ($\overline{x}_w$) as:
 
 $$
 \overline{x}_w = \frac{\sum w*x}{\sum w}
@@ -63,41 +67,55 @@ This example illustrates the process for a single case, where two 2011 LSOAs hav
 
 1) Start with the 2021 LSOA and the 2011 Output Areas with their population-weighted centroids
 
-   ![Plot1](Plots\Plot1.png)
+   <p align="center">
+     <img src="Plots/Plot1.png" width="1200">
+   </p>
 
 2. Look at which 2011 Output Areas have population-weighted centroids that intersect with the 2021 LSOA
 
-   <img src="Plots\Plot2.png" alt="Plot2" style="zoom: 25%;" />
+   <p align="center">
+     <img src="Plots/Plot2.png" width="700">
+   </p>
 
 3. Select only the intersecting 2011 Output Areas
 
-   <img src="Plots\Plot3.png" alt="Plot4" style="zoom:25%;" />
+   <p align="center">
+     <img src="Plots/Plot3.png" width="700">
+   </p>
 
    
 
 4. Assign the intersecting 2011 Output Areas to their 2011 LSOA
 
-<img src="Plots/Plot4.png" alt="Plot5" style="zoom:25%;" />
+<p align="center">
+  <img src="Plots/Plot4.png" width="700">
+</p>
 
-4. Calculate the sum of the 2011 Output Area populations within each 2011 LSOA (i.e. the cross-over population), and the sum of the 2011 Output Area populations within the whole 2021 LSOA (i.e. the reconstructed 2011 population)
+5. Calculate the sum of the 2011 Output Area populations within each 2011 LSOA (i.e. the cross-over population), and the sum of the 2011 Output Area populations within the whole 2021 LSOA (i.e. the reconstructed 2011 population)
 
-   <img src="Plots/Plot5.png" alt="Plot5" style="zoom:25%;" />
+<p align="center">
+  <img src="Plots/Plot5.png" width="700">
+</p>
 
-   
 
-5. Calculate the weight as the cross-over population divided by the reconstructed 2011 population
 
-   
+6. Calculate the weight as the cross-over population divided by the reconstructed 2011 population
 
-<img src="Plots/Plot6.png" alt="Plot6" style="zoom:25%;" />
 
-6. Using these weights ($$ w $$), for a variable measured for 2011 LSOAs ($$ x $$), we can then calculate the population-weighted mean for the 2021 LSOA ($$ \overline{x}_w $$) as:
+
+<p align="center">
+  <img src="Plots/Plot6.png" width="700">
+</p
+
+7. Using these weights ($w$), for a variable measured for 2011 LSOAs ($x$), we can then calculate the population-weighted mean for the 2021 LSOA ($\overline{x}_w$) as:
 
 $$
 \overline{x}_w = \frac{\sum w*x}{\sum w}
 $$
 
-<img src="Plots/Plot7.png" alt="Plot7" style="zoom:25%;" />
+<p align="center">
+  <img src="Plots/Plot7.png" width="700">
+</p>
 
 ## Data
 
