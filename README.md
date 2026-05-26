@@ -45,7 +45,7 @@ This code solves these issues by using a consistent method across each nation to
 
 The below outlines the method used to assign 2011 census areas to 2021/2022 census areas and then calculate the weights. The same method is used in reverse for creating the lookups in the opposite direction. For simplicity, we use the term 'LSOA' to refer to both English/Welsh LSOAs and Scottish Data Zones.
 
-1. Join 2011 Output Areas to the 2021 LSOAs based on whether the population-weighted centroid of the 2011 Output Area falls within the 2021 LSOA boundary ^*^
+1. Join 2011 Output Areas to the 2021 LSOAs based on whether the population-weighted centroid of the 2011 Output Area falls within the 2021 LSOA boundary <sup>*</sup>
 2. Merge in the 2011 population for each of the joined Output Areas
 3. Merge in the 2011 LSOA for each of the joined Output Areas
 4. For each 2021 LSOA - 2011 LSOA pair, calculate the total population of the intersecting 2011 Output Areas, which we call the cross-over population
@@ -57,7 +57,7 @@ $$
 \overline{x}_w = \frac{\sum w*x}{\sum w}
 $$
 
-^*^ A small number of LSOAs (157 in England and Wales, 132 in Scotland) have no 2011 Output Area centroid within them. For these, the join is based on whether the LSOA and Output Area boundaries intersect, rather than based on the centroids.
+<sup>*</sup> A small number of LSOAs (157 in England and Wales, 132 in Scotland) have no 2011 Output Area centroid within them. For these, the join is based on whether the LSOA and Output Area boundaries intersect, rather than based on the centroids.
 
 
 
