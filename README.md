@@ -12,7 +12,7 @@ Despite there being some existing 'best-fit' lookups between 2011 and 2021/2022 
 * not necessarily a consistent method used across England, Wales and Scotland
 * do not go in both directions (old &harr; new)
 
-This code solves these issues by using a consistent method across each nation to calculate weights to convert data between areas in both directions. The resultant lookups can be found in the `Output` folder.
+This code solves these issues by using a consistent method across each nation to calculate weights to convert data between areas in both directions. The resultant lookups can be found in the `Output` folder. There is also some example code that shows how to use the lookups to convert data in the `Code` folder.
 
 > [!WARNING]
 >
@@ -25,7 +25,7 @@ This code solves these issues by using a consistent method across each nation to
 
 
 <p align="center">
-  <img src="Plots/Introduction Plot.png" width="800">
+  <img src="Plots/Introduction Plot.png" style="width: 50%;">
 </p>
 
 
@@ -68,19 +68,21 @@ This example illustrates the process for a single case, where two 2011 LSOAs hav
 1) Start with the 2021 LSOA and the 2011 Output Areas with their population-weighted centroids
 
    <p align="center">
-     <img src="Plots/Plot1.png" width="1200">
+     <img src="Plots/Plot1.png" style = "width: 100%;">
    </p>
+   
+   
 
 2. Look at which 2011 Output Areas have population-weighted centroids that intersect with the 2021 LSOA
 
    <p align="center">
-     <img src="Plots/Plot2.png" width="700">
+     <img src="Plots/Plot2.png" style = "width: 60%;">
    </p>
 
 3. Select only the intersecting 2011 Output Areas
 
    <p align="center">
-     <img src="Plots/Plot3.png" width="700">
+     <img src="Plots/Plot3.png" style = "width: 60%;">
    </p>
 
    
@@ -88,13 +90,13 @@ This example illustrates the process for a single case, where two 2011 LSOAs hav
 4. Assign the intersecting 2011 Output Areas to their 2011 LSOA
 
 <p align="center">
-  <img src="Plots/Plot4.png" width="700">
+  <img src="Plots/Plot4.png" style = "width: 60%;">
 </p>
 
 5. Calculate the sum of the 2011 Output Area populations within each 2011 LSOA (i.e. the cross-over population), and the sum of the 2011 Output Area populations within the whole 2021 LSOA (i.e. the reconstructed 2011 population)
 
 <p align="center">
-  <img src="Plots/Plot5.png" width="700">
+  <img src="Plots/Plot5.png" style = "width: 60%;">
 </p>
 
 
@@ -104,7 +106,7 @@ This example illustrates the process for a single case, where two 2011 LSOAs hav
 
 
 <p align="center">
-  <img src="Plots/Plot6.png" width="700">
+  <img src="Plots/Plot6.png" style = "width: 60%;">
 </p
 
 7. Using these weights ($w$), for a variable measured for 2011 LSOAs ($x$), we can then calculate the population-weighted mean for the 2021 LSOA ($\overline{x}_w$) as:
@@ -114,7 +116,7 @@ $$
 $$
 
 <p align="center">
-  <img src="Plots/Plot7.png" width="700">
+  <img src="Plots/Plot7.png" style = "width: 60%;">
 </p>
 
 ## Data
